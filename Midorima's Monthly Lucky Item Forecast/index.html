@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Monthly Lucky Item Forecast</title>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link rel="stylesheet" href="css/styles.css">
+        <script src="js/script.js" defer></script>
+
+    </head>
+
+    <body>            
+        <main class="fortune-card">
+            <p class="eyebrow">Oha Asa's monthly briefing</p>
+            <h1>Midorima's Monthly Forecast</h1>
+            <p class="intro">Midorima has consulted the stars. Your lucky item is mandatory. Do not argue with the horoscope.</p>
+
+            <form id="fortune-form">
+                <label for="sign">Your Zodiac Sign</label>
+                <select id="sign" name="sign" required>
+                    <option value="" selected disabled>Choose your sign</option>
+                    <option>Aries</option>
+                    <option>Taurus</option>
+                    <option>Gemini</option>
+                    <option>Cancer</option>
+                    <option>Leo</option>
+                    <option>Virgo</option>
+                    <option>Libra</option>
+                    <option>Scorpio</option>
+                    <option>Sagittarius</option>
+                    <option>Capricorn</option>
+                    <option>Aquarius</option>
+                    <option>Pisces</option>
+                </select>
+        
+                <label for="month">Month</label>
+                <select id="month" name="month" required>
+                    <option value="" selected disabled>Choose a month</option>
+                    <option>January</option>
+                    <option>February</option>
+                    <option>March</option>
+                    <option>April</option>
+                    <option>May</option>
+                    <option>June</option>
+                    <option>July</option>
+                    <option>August</option>
+                    <option>September</option>
+                    <option>October</option>
+                    <option>November</option>
+                    <option>December</option>
+                </select>
+
+                <button type="submit">Reveal my forecaast</button>
+            </form>
+
+            <section id="fortune">
+                <p>Your forecast will appear here</p>
+            </section>
+        </main>
+    </body>
+</html>
